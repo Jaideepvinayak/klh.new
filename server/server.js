@@ -25,7 +25,8 @@ const mockEvents = [
 
 
 // --- MIDDLEWARE SETUP ---
-app.use(cors({ origin: 'http://localhost:5173' })); 
+// Allow the frontend dev server (5173) and the static server (3000) during development
+app.use(cors({ origin: ['http://localhost:5173', 'http://localhost:3000'] })); 
 app.use(bodyParser.json());
 
 

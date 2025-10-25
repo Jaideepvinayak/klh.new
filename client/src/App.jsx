@@ -18,7 +18,7 @@ const KlhHeader = ({ user, onLogout }) => (
     <div className="klh-main-header">
       <Link to="/">
         <img 
-          src="https://www.kluniversity.in/img/logo.png" 
+          src="KLH_Logo.png" 
           alt="KLH Logo" 
           className="klh-logo"
         />
